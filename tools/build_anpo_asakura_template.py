@@ -295,11 +295,12 @@ for i, b in enumerate(SS):
             J(s, s + 2.1, f'tl.fromTo("#fc{i}",{{scale:1}},{{scale:1.05,duration:2.1,ease:"none"}},{s:.3f});'); flash(s, "#fff", .6, .2); hit(s, "boom")
         if not (b.get("black") or b.get("summary")):
             cs = cues(txt); tot = sum(len(c) for c in cs); tc = s
+            sdur = t.get("split", dur); cend = (s + sdur + .1) if t.get("split") else e + .1  # 投稿の読み上げ区間は字幕を出さない(カードが本文)
             for j, c in enumerate(cs):
-                d = dur * len(c) / tot; dc = disp(c).rstrip("。"); ln = wrap(dc) or [dc]
+                d = sdur * len(c) / tot; dc = disp(c).rstrip("。"); ln = wrap(dc) or [dc]
                 if max(zw(x) for x in ln) > 27 or len(ln) > 2: raise SystemExit(f"caption overflow {b['id']} {dc}")
                 sid = f"c{i}_{j}"; sp = "".join(f'<span id="{sid}_{q}">{color(x, F)}</span>' for q, x in enumerate(ln))
-                timed("cap", tc, (tc + d + .06) if j < len(cs) - 1 else e + .1, f'<div class="capin">{sp}</div>', idv=sid, z=40)
+                timed("cap", tc, (tc + d + .06) if j < len(cs) - 1 else cend, f'<div class="capin">{sp}</div>', idv=sid, z=40)
                 for q in range(len(ln)):
                     J(tc, tc + d, f'tl.from("#{sid}_{q}",{{opacity:0,y:16,duration:.14,ease:"power3.out"}},{tc + d * .5 * q:.3f});')
                 tc += d
