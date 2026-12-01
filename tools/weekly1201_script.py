@@ -31,7 +31,7 @@ KO = "KNOCK OUT 公式（12月1日 記者会見）"
 FW = "ふわっとmikuruチャンネル"
 FW_DIV = FW + "（12月1日「【ご報告】離婚しました」）"
 FW_SB = FW + "（11月28日「安全に斬り合える日本刀で新競技作ります」）"
-GACHI = "ガチの朝倉未来（11月30日「新団体の件」）"
+# 「ガチの朝倉未来」の「新団体の件」は冒頭に無断転載・切り抜き禁止の表示があるため使用しない（2026-12-01 ユーザー指摘）
 SER = "せりなチャンネル（12月1日「離婚した件について」）"
 
 # ======== 冒頭（要約） ========
@@ -103,16 +103,15 @@ R("c7", "samurai", 398.8, 5.8, "侍が途中でやめるなんてないでしょ
 N("c8", "さらに、那須川天心や秋元強真、弟の朝倉海などを呼んで、トーナメントを開いてみたいとも話しました。", sec="sb", bg="sb_match2", src=FW_SB)
 N("c9", "ただし、これは新しい格闘技団体とは別の話だと強調しています。", sec="sb", bg="sb_talk2", src=FW_SB)
 R("c10", "samurai", 364.7, 6.0, "これ新団体とは全然別の話で|格闘技の新団体は来年の4月くらいからスタートします", who="朝倉未来", src=FW_SB)
-N("c11", "その新団体について、朝倉は翌日のXでオーディションの開催を告知しました。", sec="sb", bg="neworg", src=GACHI, rv="N",
+N("c11", "その新団体について、朝倉は翌日のXでオーディションの開催を告知しました。", sec="sb", bg="sb_x1", src=FW_SB, rv="N",
   xcard=XC("朝倉未来", "Mikuruasakura_", "新団体、来年2月ごろオーディションするから未来のMMAの原石達応募してね\n\n参加条件はプロ3戦未満\n\n優秀な製作陣とさらに大型契約もそのうち発表する\n\nドキュメンタリーで10-12話くらいになるかな\n\nお楽しみに", "9,784", "11月29日 19:47"))
-N("c12", "十一月三十日の動画では、詳しい中身も明かしています。", sec="sb", bg="neworg2", src=GACHI)
-R("c13", "neworg", 48.9, 11.3, "BreakingDownとは違った|クリーンで真面目な本当に格闘技団体を|やっていきたいと思ってます", who="朝倉未来", src=GACHI)
-N("c14", "応募できるのは、プロのMMAが三戦未満の選手です。オーディションで三十人から五十人ほどに絞り、ドキュメンタリーを通して最後は五人と契約する計画です。", sec="sb", bg="neworg3", src=GACHI, kw="MMAプロ3戦未満 → 最終5人と契約")
-N("c15", "撮影は来年の春から始まり、ドキュメンタリーはシーズンごとに続けていく考えだということです。", sec="sb", bg="neworg4", src=GACHI)
+N("c12", "朝倉はこの新団体を、ブレイキングダウンとは違う、真面目な格闘技団体にしたいと話しています。", sec="sb", bg="sb_x2", src=FW_SB)
+N("c14", "応募できるのは、プロのMMAが三戦未満の選手です。オーディションで三十人から五十人ほどに絞り、ドキュメンタリーを通して最後は五人と契約する計画です。", sec="sb", bg="sb_x3", src=FW_SB, kw="MMAプロ3戦未満 → 最終5人と契約")
+N("c15", "撮影は来年の春から始まり、ドキュメンタリーはシーズンごとに続けていく考えだということです。", sec="sb", bg="sb_x4", src=FW_SB)
 N("c16", "この発表に反応したのが、朝倉とSNSで言い争いを続けている安保瑠輝也です。侍バトルの記事を引用して、こう書きました。", sec="sb", bg="sb_talk3", src=FW_SB, rv="M",
   xread="え、サムライソウルのパクリやん。人に厳しく自分に甘いのはあかんで。それ巷で噂の不義理やで。",
   xcard=XC("安保瑠輝也", "anpo_rukiya", "え、サムライソウルのパクリやん\n\n人に厳しく自分に甘いのはあかんで〜\nそれ巷で噂の不義理やで〜", "2,558", "11月30日 15:10"))
-N("c17", "安保が主宰するサムライソウルも、オーディションとドキュメンタリーで格闘家を発掘する番組です。新団体のオーディション告知にも、こう返しています。", sec="sb", bg="neworg5", src=GACHI, rv="M",
+N("c17", "安保が主宰するサムライソウルも、オーディションとドキュメンタリーで格闘家を発掘する番組です。新団体のオーディション告知にも、こう返しています。", sec="sb", bg="sb_x5", src=FW_SB, rv="M",
   xread="エムエムエープロさんせん未満やって。俺出れるやん。オファーまだ？",
   xcard=XC("安保瑠輝也", "anpo_rukiya", "MMAプロ3戦未満やって\n俺出れるやんオファーまだ？", "2,847", "11月30日 14:50"))
 N("c18", "川尻達也は、侍バトルにはあまり興味がないとしつつ、新団体は評価しています。", sec="sb", clip="kawajiri_sm", who="kawajiri")
@@ -153,8 +152,8 @@ BG = {
  "sb_open": ("raw/samurai", 0, FW_SB), "sb_talk": ("raw/samurai", 20, FW_SB), "sb_sword": ("raw/samurai", 75, FW_SB), "sb_sword2": ("raw/samurai", 100, FW_SB),
  "sb_match0": ("raw/samurai", 190, FW_SB), "sb_match": ("raw/samurai", 160, FW_SB), "sb_match2": ("raw/samurai", 230, FW_SB), "sb_match3": ("raw/samurai", 450, FW_SB),
  "sb_talk2": ("raw/samurai", 300, FW_SB), "sb_talk3": ("raw/samurai", 330, FW_SB), "sb_talk4": ("raw/samurai", 600, FW_SB),
- "neworg": ("raw/neworg", 0, GACHI, "notop"), "neworg2": ("raw/neworg", 30, GACHI, "notop"), "neworg3": ("raw/neworg", 150, GACHI, "notop"),
- "neworg4": ("raw/neworg", 400, GACHI, "notop"), "neworg5": ("raw/neworg", 260, GACHI, "notop"),
+ "sb_x1": ("raw/samurai", 147, FW_SB), "sb_x2": ("raw/samurai", 315, FW_SB), "sb_x3": ("raw/samurai", 262, FW_SB),
+ "sb_x4": ("raw/samurai", 480, FW_SB), "sb_x5": ("raw/samurai", 545, FW_SB),
  "kawajiri_bg": ("raw/kawajiri_sm", 180, P["kawajiri"][2]),
  "seki_notice": ("img/seki_poster.jpg", 0, "DEEP 公式（DEEP 130 IMPACT）"), "seki_notice2": ("img/seki_notice_0.png", 0, "RIZIN 公式サイト（12月1日）"),
  "seki_notice3": ("img/seki_notice_1.png", 0, "RIZIN 公式サイト（12月1日）"), "seki_notice4": ("img/seki_notice_3.png", 0, "RIZIN 公式サイト（12月1日）"),
@@ -165,7 +164,7 @@ BG = {
 
 CLIPS = {
  "kaiken_a": "raw/kaiken_a", "kaiken_b": "raw/kaiken_b", "aoki_pan": "raw/aoki_pan", "jyuki": "raw/jyuki",
- "div_a": "raw/div_a", "div_b": "raw/div_b", "samurai": "raw/samurai", "neworg": "raw/neworg", "kawajiri_sm": "raw/kawajiri_sm",
+ "div_a": "raw/div_a", "div_b": "raw/div_b", "samurai": "raw/samurai", "kawajiri_sm": "raw/kawajiri_sm",
 }
 
 DISP = {
