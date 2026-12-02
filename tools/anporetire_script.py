@@ -125,8 +125,8 @@ KW = "河原由次のYouTube（11月30日）"
 BG = {
  "op_anpo": ("raw/weightmiss", 75, AN + "（2026年10月）", "nosub"), "op_mikuru": ("raw/collab2020", 30, MK20, "nosub2"),
  "op_rizin": ("img/rizin_obit_c.jpg", 0, "RIZIN公式サイト（12月1日）"), "op_anpo2": ("raw/one_feature", 14.5, "ONE Championship Japan"),
- "mk_bd22": ("raw/ss_s2", 0, SS, "nosub"), "mk_bd22b": ("raw/ss_final", 20, SS, "nosub2"), "mk_collab": ("raw/collab2020", 100, MK20, "nosub2"),
- "mk_collab2": ("raw/mix_rules", 60, "安保瑠輝也 Rukiya Anpo（2020年8月）"), "mk_samurai": ("raw/ss_s2", 45, SS, "nosub"),
+ "mk_bd22": ("raw/ss_s2", 0, SS, "nosub"), "mk_bd22b": ("raw/ss_final", 20, SS, "zoomtop2"), "mk_collab": ("raw/collab2020", 100, MK20, "nosub2"),
+ "mk_collab2": ("raw/mix_rules", 60, "安保瑠輝也 Rukiya Anpo（2020年8月）", "nosub2"), "mk_samurai": ("raw/ss_s2", 45, SS, "nosub"),
  "mk_anpo3": ("raw/k1_ko", 0, "K-1公式", "nosub"),
  "kw_kawa": ("raw/kawa_c", 10, KW, "nosub2"), "kw_kawa2": ("raw/kawa_c", 50, KW, "nosub2"), "kw_kawajiri": ("raw/kawajiri", 0, "川尻達也のYouTube（12月1日）"),
  "mz_bd": ("raw/mizo_bd8", 0, BDO, "nosub"), "mz_bd2": ("raw/mizo_bd8", 35, BDO, "nosub"),
