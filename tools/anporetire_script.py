@@ -124,7 +124,7 @@ BDO = "BreakingDown公式"
 KW = "河原由次のYouTube（11月30日）"
 BG = {
  "op_anpo": ("raw/weightmiss", 75, AN + "（2026年10月）", "nosub"), "op_mikuru": ("raw/collab2020", 30, MK20, "nosub2"),
- "op_rizin": ("img/rizin_obit_c.jpg", 0, "RIZIN公式サイト（12月1日）"), "op_anpo2": ("raw/one_feature", 10, "ONE Championship Japan"),
+ "op_rizin": ("img/rizin_obit_c.jpg", 0, "RIZIN公式サイト（12月1日）"), "op_anpo2": ("raw/one_feature", 14.5, "ONE Championship Japan"),
  "mk_bd22": ("raw/ss_s2", 0, SS, "nosub"), "mk_bd22b": ("raw/ss_final", 20, SS), "mk_collab": ("raw/collab2020", 100, MK20, "nosub2"),
  "mk_collab2": ("raw/mix_rules", 60, "安保瑠輝也 Rukiya Anpo（2020年8月）"), "mk_samurai": ("raw/ss_s2", 45, SS),
  "mk_anpo3": ("raw/k1_ko", 0, "K-1公式"),
@@ -142,7 +142,7 @@ BG = {
  "rc_ihara": ("raw/ihara", 40, BDO + "（BreakingDown14）", "bdcrop"), "rc_bg2": ("raw/bd12", 513, BDO + "（BreakingDown12）", "bdcrop"),
  "rc_bg3": ("raw/one_fight", 140, "ONE Championship"), "rc_asahisa": ("raw/asahisa", 62, "K-1公式"),
  "fn_bg": ("raw/mix_rules", 50, "安保瑠輝也 Rukiya Anpo（2020年8月）", "nosub2"), "fn_bg2": ("raw/k1_ko", 90, "K-1公式"),
- "ed_anpo": ("raw/one_feature", 80, "ONE Championship Japan"), "ed_anpo2": ("raw/ss_final", 100, SS),
+ "ed_anpo": ("raw/one_feature", 86, "ONE Championship Japan"), "ed_anpo2": ("raw/ss_final", 100, SS),
 }
 CLIPS = {"kawa_a": "raw/kawa_a", "kawa_b": "raw/kawa_b", "kawajiri": "raw/kawajiri"}
 
